@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Delivery</title>
+<link rel="stylesheet" href="deliveries.css">
+</head>
+
+<body>
+
+<h2>Delivery (Stock Out)</h2>
+
+<button id="newDeliveryBtn">New Delivery</button>
+
+<table>
+<thead>
+
+<tr>
+<th>Reference</th>
+<th>From</th>
+<th>To</th>
+<th>Contact</th>
+<th>Schedule Date</th>
+<th>Status</th>
+</tr>
+
+</thead>
+
+<tbody id="deliveryTable"></tbody>
+
+</table>
+
+
+<div id="deliveryModal" class="modal">
+
+<h3>Create Delivery</h3>
+
+<input id="contact" placeholder="Contact">
+
+<input id="from" placeholder="From Location">
+
+<input id="to" placeholder="To Location">
+
+<input id="product" placeholder="Product">
+
+<input id="qty" type="number" placeholder="Quantity">
+
+<input id="date" type="date">
+
+<select id="status">
+<option>Draft</option>
+<option>Ready</option>
+<option>Done</option>
+</select>
+
+<button onclick="saveDelivery()">Save Delivery</button>
+<button onclick="closeModal()">Cancel</button>
+
+</div>
+
+
+<script src="deliveries.js"></script>
+
+</body>
+</html>

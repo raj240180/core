@@ -25,3 +25,37 @@ document.addEventListener('DOMContentLoaded', () => {
         window.location.href = "../Landing page/index.html"; 
     });
 });
+         // Move History Navigation
+const moveHistoryBtn = document.getElementById("moveHistoryBtn");
+
+if(moveHistoryBtn){
+    moveHistoryBtn.addEventListener("click", (e)=>{
+        e.preventDefault();
+       window.location.href = "movehistory.html";
+    });
+}
+// Live Stock Navigation
+
+const liveStockBtn = document.getElementById("liveStockBtn");
+
+if(liveStockBtn){
+liveStockBtn.addEventListener("click",(e)=>{
+e.preventDefault();
+window.location.href="livestock.html";
+});
+}
+
+
+const deliveryBtn = document.getElementById("deliveryBtn");
+
+if(deliveryBtn){
+
+deliveryBtn.addEventListener("click",(e)=>{
+
+e.preventDefault();
+
+window.location.href="deliveries.html";
+
+});
+
+}

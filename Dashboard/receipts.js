@@ -108,6 +108,22 @@ document.addEventListener('DOMContentLoaded', () => {
             date: document.getElementById('scheduleDate').value,
             status: document.getElementById('status').value
         };
+        // ===== Move History Entry Add =====
+
+          let moves = JSON.parse(localStorage.getItem("moveHistory")) || [];
+
+moves.push({
+ref: formData.ref,
+date: formData.date,
+contact: formData.supplier,
+product: "Inventory Item",
+qty: 1,
+from: "Vendor",
+to: formData.warehouse,
+type: "Receipt"
+});
+
+localStorage.setItem("moveHistory", JSON.stringify(moves));
 
         if (editIndex === -1) {
             receiptsList.push(formData);

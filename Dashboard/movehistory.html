@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Move History</title>
+
+<link rel="stylesheet" href="movehistory.css">
+
+</head>
+
+<body>
+
+<header class="top-bar">
+
+<h2>Move History</h2>
+
+<div class="actions">
+
+<input type="text" id="searchBox" placeholder="Search reference or contact">
+
+<button onclick="goDashboard()">Dashboard</button>
+
+</div>
+
+</header>
+
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Reference</th>
+<th>Date</th>
+<th>Contact</th>
+<th>Product</th>
+<th>From</th>
+<th>To</th>
+<th>Qty</th>
+<th>Type</th>
+
+</tr>
+
+</thead>
+
+<tbody id="historyBody"></tbody>
+
+</table>
+
+</div>
+
+<script src="movehistory.js"></script>
+
+</body>
+</html>
